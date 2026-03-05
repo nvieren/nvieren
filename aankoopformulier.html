@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="utf-8">
+    <title>Aankoopformulier – Swap Safari</title>
+</head>
+
+<body>
+    <header>
+        <h1>Hier kan je doorgaan met je aankoop.</h1>
+        <figure>
+            <a href="https://www.ugent.be/" target="_blank"><img src="SwapSafari.png" alt="Afbeelding kleren"></a>
+            <figcaption>Deze afbeeldinging is een link naar ugent.be</figcaption>
+        </figure>
+        <nav>
+            <ul>
+                <li><a href="index.html">Index</a></li>
+                <li><a href="aankoopformulier.html">Aankoopformulier</a></li>
+                <li><a href="#producten">Producten</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <form action="mailto:niel.vieren@ugent.be" method="POST">
+
+
+            <fieldset>
+                <legend>Persoonlijke gegevens</legend>
+                <label for="naam">Naam:</label>
+                <input id="naam" name="naam" type="text" required placeholder="Voornaam Naam" required><br>
+                <label for="date">Geboortedatum:</label>
+                <input id="date" name="date" type="date" required><br>
+                <label for="telefoon">Telefoonnummer:</label>
+                <input type="tel" id="telefoon" name="telefoon" required placeholder="bv. 0470 12 34 56"><br>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required placeholder="bv. tobias.maes@gmail.com"><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Informatie aankoop</legend>
+                <label>Kledingcategorieën:</label><br>
+
+                <label for="truien">Truien</label>
+                <input id="truien" name="Kledingcategorieën" type="checkbox" value="truien">
+
+                <label for="Broeken">Broeken</label>
+                <input id="Broeken" name="Kledingcategorieën" type="checkbox" value="Broeken">
+
+                <label for="Shirts">Shirts</label>
+                <input id="Shirts" name="Kledingcategorieën" type="checkbox" value="Shirts">
+
+                <label for="hoofdeksels">hoofdeksels</label>
+                <input id="hoofdeksels" name="Kledingcategorieën" type="checkbox" value="hoofdeksels">
+                <br>
+
+                <label for="verzend">Verzendmethode:</label>
+                <select id="verzend" name="verzend" required>
+                    <option value="ophalen">Ophalen</option>
+                    <option value="postnl">Verzenden (PostNL)</option>
+                    <option value="bpost">Verzenden (bpost)</option>
+                    <option value="dpd">Verzenden (DPD)</option>
+                    <option value="koerier">Koerierdienst</option>
+                </select><br>
+
+
+                <label for="opmerking">Extra opmerkingen:</label><br>
+                <textarea id="opmerking" name="opmerking" rows="4" cols="40"></textarea><br>
+
+
+            </fieldset>
+            <input type="reset" value="Formulier leegmaken">
+            <input type="image" src="media/verzend.png" alt="Verzend het formulier">
+
+        </form>
+    </main>
+    <footer>
+
+
+        <h2>Ons afhaalpunt</h2>
+
+        <address>
+            <a href="https://maps.app.goo.gl/vaQNoeKlogT3fEW67" target="_blank">
+                Old Mombasa Rd, Nairobi, Kenia
+            </a>
+        </address>
+
+
+
+        <time datetime="2026-03-03">3 maart 2026</time>
+    </footer>
+</body>
